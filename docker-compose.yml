@@ -1,0 +1,8 @@
+services:
+  mongo-client:
+    image: mongo:8.0
+    container_name: contentflow-mongo-client
+    volumes:
+      - ./datos:/datos
+    working_dir: /datos
+    entrypoint: ["sleep", "infinity"]
